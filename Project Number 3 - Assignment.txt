@@ -1,0 +1,43 @@
+
+English:
+
+Class "Data"
+
+Create a Java class to represent a date. The class, named "Data", should have three attributes: year, month, and day (integer numbers).
+
+Dates between the years 1900 and 2100 will be considered. The dates can be presented in two formats: "01/03/22" or "March, 1st, 2022".
+
+The class should include the following components:
+
+Constructors with and without arguments (the default date is 01/01/1900);
+Copy constructor;
+Access methods (validating possible values for the attributes);
+toString(), equals(), and clone() methods;
+Method to set an object with the system date;
+Method to return the number of days elapsed since the reference date (01/01/1900);
+Method to indicate whether an object contains a date from a leap year;
+A class variable to define the date presentation format;
+Appropriate class methods for accessing the class variable;
+Use of 'this' (as a reference and as a method).
+In the project to be created, a class should also be included to test all properties of the "Data" class.
+
+
+
+Português:
+
+Criar uma classe Java para representar uma data. A classe, a designar por Data, deverá ter três atributos: ano, mês e dia (números inteiros).
+
+Serão consideradas datas entre os anos 1900 e 2100. As datas podem ser apresentadas em dois formatos: "01/03/22" ou "1 de março de 2022".
+
+A classe deverá incluir os seguintes componentes:
+
+Construtores com e sem argumentos (a data por defeito é 01/01/1900);
+Construtor de cópia;
+Métodos de acesso (validando os valores possíveis para os atributos);
+Métodos toString(), equals() e clone();
+Método para colocar um objeto com a data do sistema;
+Método para retornar o número de dias decorridos desde a data de referência (01/01/1900);
+Método para indicar se um objeto contém uma data de um ano bissexto;
+Uma variável de classe para definir o formato de apresentação da data; • Métodos de classe adequados para acesso à variável de classe;
+Uso de this (como referência e como método).
+No projeto a criar deverá ser ainda incluída uma classe que permita testar todas as propriedades da classe Data.
